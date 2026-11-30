@@ -1,5 +1,11 @@
 # Release Notes
 
+## Unreleased
+
+- Removed UserLayer functionality (service-userlayer, control-userlayer, userlayer layer type and handling, `myplacesimport` bundle handler) replaced by MyFeatures. Applications using UserLayer should migrate user data to MyFeatures with an earlier Oskari version before upgrading.
+- Moved the import file parsers (GeoJSON, SHP, KML/KMZ, GPX, MIF, GPKG) from service-userlayer to service-myfeatures (`org.oskari.map.myfeatures.input`). `UserLayerException` is now `FeatureParseException` and `UserLayerService` is now `UserDataLayerService`.
+- Removed the `userlayer` and `myfeatures_userlayer` flyway modules.
+
 ## 3.4.3
 
 Note! Only needed if you have migrated user content to myfeatures and use Swedish as a language in your Oskari instance.

@@ -1,5 +1,17 @@
 # Migration guide
 
+## 4.0.0
+
+### Removal of UserLayer functionality
+
+UserLayer functionality has been removed from Oskari. Applications using UserLayer must have migrated their user data to MyFeatures with an earlier Oskari version (using the `myfeatures_userlayer` flyway module) before upgrading. The migration module has been removed.
+
+Before upgrading to Oskari 4.0:
+1. Remove `userlayer` and `myfeatures_userlayer` from `db.additional.modules` in `oskari-ext.properties`
+2. Remove `db.userlayer.*` and other `userlayer.*` properties (for example `userlayer.max.filesize.mb`) from configuration
+3. Ensure all user data has been migrated to MyFeatures using the previous Oskari version
+4. Remove `myplacesimport` bundle from appsetups if it's still present
+
 ## 3.4.2
 
 ### Clean up myfeatures layers locales
