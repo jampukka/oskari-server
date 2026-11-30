@@ -1,5 +1,9 @@
 # Release Notes
 
+## Unreleased
+
+- Removed MyPlaces functionality (service-myplaces, control-myplaces, myplaces layer type and handling) replaced by MyFeatures. Applications using MyPlaces should migrate user data to MyFeatures with an earlier Oskari version before upgrading.
+
 ## 3.4.3
 
 Note! Only needed if you have migrated user content to myfeatures and use Swedish as a language in your Oskari instance.

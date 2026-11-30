@@ -1,5 +1,16 @@
 # Migration guide
 
+## 4.0.0
+
+### Removal of MyPlaces functionality
+
+MyPlaces functionality has been removed from Oskari. Applications using MyPlaces must have migrated their user data to MyFeatures with an earlier Oskari version before upgrading.
+
+Before upgrading to Oskari 4.0:
+1. Remove `myplaces` from `db.additional.modules` in `oskari-ext.properties`
+2. Remove `myplaces.baselayer.id` and `db.myplaces.*` properties from configuration
+3. Ensure all user data has been migrated to MyFeatures using the previous Oskari version
+
 ## 3.4.2
 
 ### Clean up myfeatures layers locales
